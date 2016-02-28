@@ -26,14 +26,17 @@ The installation of the Just Print contains the following important files:
 
 ## Basic Debugging 
 
-**Problem : ** Download dialog box appeared in firefox.
+**Problem** :  Download dialog box appeared in firefox.
 **Possible Causes ** 
-1. The mimeTypes.rdf is not part of the firefox profile being used. **Solution** : Copy the mimeTypes.rdf file to the Firefox profile folder (.mozilla/firefox/[profile-folder-name])
+1. The mimeTypes.rdf is not part of the firefox profile being used. 
+**Solution** : Copy the mimeTypes.rdf file to the Firefox profile folder (.mozilla/firefox/[profile-folder-name])
 
-**Problem : ** File silently downloaded but did not print.
+**Problem** :  File silently downloaded but did not print.
 **Possible Causes ** 
-1. Netcat print server is not running. **Solution** : Check if nohup.out files exists. If it doesn't, the netcat print server is not running. If it exists, use the log to debug.
+1. Netcat print server is not running. 
+**Solution** : Check if nohup.out files exists. If it doesn't, the netcat print server is not running. If it exists, use the log to debug.
 
-2. Print.rb file is not executable. **Solution** : Check file permissions for print.rb and ensure that you have ruby correctly installed. If the file is executable, you should be able to find a print_log file in the /tmp folder.
+2. Print.rb file is not executable. 
+**Solution** : Check file permissions for print.rb and ensure that you have ruby correctly installed. If the file is executable, you should be able to find a print_log file in the /tmp folder.
  
  
