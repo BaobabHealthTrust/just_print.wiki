@@ -27,12 +27,12 @@ The installation of the Just Print contains the following important files:
 ## Basic Debugging 
 
 **Problem** :  Download dialog box appeared in firefox.
-**Possible Causes ** 
+**Possible Causes** 
 1. The mimeTypes.rdf is not part of the firefox profile being used. 
 **Solution** : Copy the mimeTypes.rdf file to the Firefox profile folder (.mozilla/firefox/[profile-folder-name])
 
 **Problem** :  File silently downloaded but did not print.
-**Possible Causes ** 
+**Possible Causes** 
 1. Netcat print server is not running. 
 **Solution** : Check if nohup.out files exists. If it doesn't, the netcat print server is not running. If it exists, use the log to debug.
 
